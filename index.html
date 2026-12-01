@@ -4,224 +4,164 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamora Beauty Salon | Hair, Spa and Nails</title>
+    <meta name="description"
+        content="Glamora Beauty Salon offers hair styling, facials, massage and nail art. Book your appointment online.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <title>Beauty Salon</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <script src="index.js"></script>
-    <header>
-        <div class="container">
-            <nav class="navbar">
-                <div class="logo">Beauty Parlour</div>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#sevices">Services</a></li>
-                    <li><a href="testimonials">Testimonials</a></li>
-                </ul>
-            </nav>
+
+    <header id="navbar">
+        <div class="container bar">
+            <a href="#home" class="logo">Glamora</a>
+            <button id="menu-btn" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#booking">Book</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </div>
     </header>
 
-    <!-- hero section guys -->
-    <section class="hero" id="home">
-        <div class="hero-content scroll-reveal">
-            <h1 class="hero-title">Transform Your beauty Experience</h1>
-            <p class="hero-text">Discover luxury Beauty treatment crafted by expert in our state-of-the-art studio</p>
-            <a href="#" class="btn">
-                <i class="fas fa-calendar-alt"></i>
-                Book Appointment
-            </a>
-        </div>
-        <div class="hero-image scroll-reveal">
-            <img src="images/main pic.jpg" alt="">
-        </div>
-    </section>
-
-    <!-- service section guys -->
-    <section class="service" id="service">
-        <div class="container">
-            <h2 class="scroll-reveal">Our services</h2>
-            <div class="service-grid">
-                <div class="service-card scroll-reveal">
-                    <div class="service-icon">
-                        <i class="fas fa-spa"></i>
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1>Hair, skin and nails, done properly.</h1>
+                    <p>Glamora is a beauty studio where trained stylists take time to listen, then deliver the look you
+                        asked for.</p>
+                    <div class="btns">
+                        <a href="#booking" class="btn"><i class="fas fa-calendar-alt"></i> Book appointment</a>
+                        <a href="#services" class="btn ghost">See services</a>
                     </div>
-                    <h3>Luxury Spa</h3>
-                    <p>premium facial and body treatments using organic products</p>
                 </div>
-                <div class="service-card scroll-reveal">
-                    <div class="service-icon">
-                        <i class="fas fa-cut"></i>
-                    </div>
-                    <h3>Hair Styling</h3>
-                    <p>expert coloring, cutting, and styling services</p>
-                </div>
-                <div class="service-card scroll-reveal">
-                    <div class="service-icon">
-                       <i class="fas fa-paint-brush"></i>
-                    </div>
-                    <h3>Nail ART</h3>
-                    <p>creating nail design with premium products</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- testimonials section -->
-        <section class="testimonials" id="testimonials">
-            <div class="container">
-                <h2 class="scroll-reveal">Client stories</h2>
-                <div class="testimonial-grid">
-                    <div class="testimonial-card scroll reveal">
-                        <img src="images/girl5.jpg" alt="client" class="client-photo">
-                        <div class="ratings">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <p>the best beauty experience i've ever had! Truly transformative result</p>
-                        <h4>Sarah Johnson</h4>
-                    </div>
-                    <div class="testimonial-card scroll reveal">
-                        <img src="images/girl9.jpg" alt="client" class="client-photo">
-                        <div class="ratings">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <p>Outstanding services and attention to detail. Highly recommended</p>
-                        <h4>Ema Davis</h4>
-                    </div>
-                    <div class="testimonial-card scroll-reveal">
-                        <img src="images/girl.jpg" alt="client" class="client-photo">
-                        <div class="ratings">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star-half-alt"></i>
-                        </div>
-                        <p>my go-to place for luxury treatment Always exceptional</p>
-                        <h4>Olivia Wilson</h4>
-                    </div>
-
+                <div class="hero-img">
+                    <img src="images/main pic.jpg" alt="Client smiling after a hair and beauty treatment at Glamora">
                 </div>
             </div>
         </section>
 
-        <!-- booking section -->
-        <section class="booking" id="booking">
+        <section class="section" id="services">
             <div class="container">
-                <div class="booking-content scroll-reveal">
-                    <h3>Book your session</h3>
-                    <p class="section-subtitle">Fill the form below to reserve your beauty experience</p>
-
-                    <form class="booking-form">
-                        <div class="form-grid">
-                            <div class="input-group">
-                                <input type="text" id="name" required>
-                                <label for="name">Full Name</label>
-                                <i class="fas fa-user"></i>
-                            </div>
-                        
-
-                            <div class="input-group">
-                                <input type="email" id="email" required>
-                                <label for="email">Email Address</label>
-                                <i class="fas fa evelope"></i>
-                            </div>
-
-                            <div class="input-group">
-                                <input type="tel" id="phone" required>
-                                <label for="phone">Phone number</label>
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="input-group">
-                                <select name="service" id="service" required>
-                                    <option value="">select service</option>
-                                    <option value="">Hair style</option>
-                                    <option value="">Facial treatment</option>
-                                    <option value="">Message Therapy</option>
-                                </select>
-                                <i class="fas fa-spa"></i>
-                            </div>
-
-                            <div class="input-group">
-                                <input type="date" id="date" required>
-                                <label for="date">Preferred Date</label>
-                                <i class="fas fa-calender-alt"></i>
-                            </div>
-
-                            <div class="input-group">
-                                <input type="time" id="time" required>
-                                <label for="time">preferred time</label>
-                                <i class="fas fa-clock"></i>
-                            </div>
-                        </div>
-                        <div class="input-group" full-width>
-                            <textarea id="message" rows="4" placeholder="special request..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn">
-                            <i class="fas fa-paper-plane"></i>
-                            Book now
-                        </button>
-
-                    </form>
+                <h2>Our services</h2>
+                <p class="sub">Three things we do every day, and do well.</p>
+                <div class="grid">
+                    <article class="card reveal"><i class="fas fa-spa"></i>
+                        <h3>Luxury spa</h3>
+                        <p>Facials and body treatments using gentle, skin-friendly products.</p>
+                    </article>
+                    <article class="card reveal"><i class="fas fa-cut"></i>
+                        <h3>Hair styling</h3>
+                        <p>Cutting, colouring, braiding and styling for every hair type.</p>
+                    </article>
+                    <article class="card reveal"><i class="fas fa-paint-brush"></i>
+                        <h3>Nail art</h3>
+                        <p>Manicures, pedicures and custom nail designs.</p>
+                    </article>
                 </div>
-
             </div>
         </section>
 
-        <!-- Add this footer section before closing body tag -->
-        <footer>
+        <section class="section dark" id="testimonials">
             <div class="container">
-                <div class="footer-content" scroll-reveal>
-                    <div class="footer-col">
-                        <h3>Glamora</h3>
-                        <p>where beauty meeet perfection . Experiece luxury treatment from expert professionals in serene environment </p>
-                        <div class="social-links">
-                            <a href="#"><i class="fab fa-instagram"></i></a>
-                            <a href="#"><i class="fab fa-facebook"></i></a>
-                            <a href="#"><i class="fab fa-tiktok"></i></a>
-                            <a href="#"><i class="fab fa-pinterest"></i></a>
-                        </div>
-                    </div>
-
-                    <div class="footer-col">
-                        <h3>Quick links</h3>
-                        <ul class="footer-links">
-                            <li><a href="#home">Home</a></li>
-                            <li><a href="#services">Services</a></li>
-                            <li><a href="#testimonials">Testimonials</a></li>
-                            <li><a href="#about us">About us</a></li>
-                            <li><a href="#contact">Contact</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="footer-col">
-                        <h3>Contact info</h3>
-                        <p><i class="fas fa-map-marer-alt"></i>123 Beauty Street, glam city</p>
-                        <p class="fas fa-phone">+2348135297989</p>
-                        <p><i class="fas fa-evelope"></i>hello@glamore.com</p>
-                        <p><i class="fas fa-clock"></i>Mon - Sat : 9AM - 8PM</p>
-                    </div>
-                </div>
-                <div class="copyright scroll-reveal">
-                    <p>&copy; 2026 Glamore All rights reserved  . by Donald|</p>
+                <h2>What clients say</h2>
+                <div class="grid">
+                    <figure class="review reveal">
+                        <img src="images/girl5.jpg" alt="Sarah Johnson" class="photo">
+                        <div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i></div>
+                        <blockquote>The best beauty experience I've ever had. The result was exactly what I wanted.
+                        </blockquote>
+                        <figcaption>Sarah Johnson</figcaption>
+                    </figure>
+                    <figure class="review reveal">
+                        <img src="images/girl9.jpg" alt="Ema Davis" class="photo">
+                        <div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i></div>
+                        <blockquote>Great service and real attention to detail. I recommend it.</blockquote>
+                        <figcaption>Ema Davis</figcaption>
+                    </figure>
+                    <figure class="review reveal">
+                        <img src="images/girl.jpg" alt="Olivia Wilson" class="photo">
+                        <div class="stars" aria-label="4.5 out of 5 stars"><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star-half-alt"></i></div>
+                        <blockquote>My go-to place for a proper treatment. Always excellent.</blockquote>
+                        <figcaption>Olivia Wilson</figcaption>
+                    </figure>
                 </div>
             </div>
-        </footer>
+        </section>
 
+        <section class="section" id="booking">
+            <div class="container narrow">
+                <h2>Book your session</h2>
+                <p class="sub">Fill in the form and we'll confirm your booking on WhatsApp.</p>
+                <form id="booking-form" class="form">
+                    <label>Full name<input type="text" name="name" autocomplete="name" required></label>
+                    <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+                    <label>Service
+                        <select name="service" required>
+                            <option value="">Choose a service</option>
+                            <option>Hair styling</option>
+                            <option>Facial treatment</option>
+                            <option>Massage therapy</option>
+                            <option>Nail art</option>
+                        </select>
+                    </label>
+                    <label>Preferred date<input type="date" name="date" id="date" required></label>
+                    <label>Preferred time<input type="time" name="time" required></label>
+                    <label class="full">Special requests (optional)<textarea name="message" rows="3"></textarea></label>
+                    <button type="submit" class="btn full"><i class="fab fa-whatsapp"></i> Send booking on
+                        WhatsApp</button>
+                </form>
+            </div>
+        </section>
+    </main>
 
+    <footer id="contact">
+        <div class="container foot">
+            <div>
+                <h3>Glamora</h3>
+                <p>Where good hair, healthy skin and great nails come together.</p>
+                <div class="social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#booking">Book</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Visit us</h3>
+                <p><i class="fas fa-location-dot"></i> 123 Beauty Street, Akure</p>
+                <p><i class="fas fa-phone"></i> <a href="tel:+2348135297989">+234 813 529 7989</a></p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:hello@glamora.com">hello@glamora.com</a></p>
+                <p><i class="fas fa-clock"></i> Mon to Sat, 9am to 8pm</p>
+            </div>
+        </div>
+        <p class="copy">&copy; <span id="year">2026</span> Glamora. Website by Donald Vidal.</p>
+    </footer>
 
-
-
-    </section>
+    <script src="index.js"></script>
 </body>
 
 </html>
